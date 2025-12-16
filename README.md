@@ -66,7 +66,7 @@ class QuizQuestion(BaseModel):
 cd ai-quiz-game
 
 # 2. Create virtual environment
-uv venv
+uv .venv
 
 # 3. Activate virtual environment (Windows)
 .venv\Scripts\activate
@@ -80,5 +80,6 @@ uv sync
 GEMINI_API_KEY=your_api_key_here
 
 # 6. Run the application
-streamlit run app.py
+streamlit run main.py
+
 
